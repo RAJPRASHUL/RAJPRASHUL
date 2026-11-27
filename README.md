@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Prashulraj ⚡  <br>An I’ve completed my Bachelor of Engineering in Artificial Intelligence and Machine Learning and have a strong foundation in full-stack development, including frontend and backend development, databases, and DevOps practices.<br><br>Skilled in Python, JavaScript, React, Node.js, MongoDB, MySQL, Docker, and Git, with working knowledge of Retrieval-Augmented Generation (RAG) and modern AI workflows, focused on building efficient and scalable software systems.<br><br>📫 Reach me at: prashulraj522@gmail.com
+Hi, I'm Prashulraj ⚡  <br>I’ve completed my Bachelor of Engineering in Artificial Intelligence and Machine Learning and have a strong foundation in full-stack development, including frontend and backend development, databases, and DevOps practices.<br><br>Skilled in Python, JavaScript, React, Node.js, MongoDB, MySQL, Docker, and Git, with working knowledge of Retrieval-Augmented Generation (RAG) and modern AI workflows, focused on building efficient and scalable software systems.<br><br>📫 Reach me at: prashulraj522@gmail.com
 
 
 ## 🌐 Socials:
